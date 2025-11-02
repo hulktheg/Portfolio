@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio von Aleksa Bicanic – Frontend-Entwickler. Projekte, Fähigkeiten und Kontakt." />
+  <title>Aleksa Bicanic • Portfolio</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== Navigation ===== -->
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <a href="#hero" class="logo">Aleksa<span>Bicanic</span></a>
+
+      <nav class="nav" id="nav">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link">Über mich</a></li>
+          <li><a href="#skills" class="nav-link">Fähigkeiten</a></li>
+          <li><a href="#projects" class="nav-link">Projekte</a></li>
+          <li><a href="#contact" class="nav-link">Kontakt</a></li>
+        </ul>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Menü umschalten">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== Hero ===== -->
+    <section class="hero" id="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow">Hallo, ich bin</p>
+          <h1 class="hero-title">Aleksa Bicanic</h1>
+          <h2 class="hero-subtitle">Frontend-Entwickler & UI-Designer</h2>
+
+          <p class="hero-desc">
+            Ich entwickle moderne, benutzerfreundliche Webseiten mit klarem Code,
+            ansprechendem Design und Liebe zum Detail.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn primary-btn">Meine Projekte</a>
+            <a href="#contact" class="btn secondary-btn">Kontakt aufnehmen</a>
+          </div>
+        </div>
+
+        <div class="hero-image-wrapper">
+          <div class="hero-image-placeholder"><span>IS</span></div>
+          <p class="hero-location">Wohnhaft in Deutschland 🇩🇪</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Über mich ===== -->
+    <section class="section about" id="about">
+      <div class="container section-inner">
+        <div class="section-header">
+          <h2 class="section-title">Über mich</h2>
+          <p class="section-tagline">Wer ich bin & wie ich arbeite</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text card">
+            <p>
+              Ich bin ein leidenschaftlicher Frontend-Entwickler mit Fokus auf
+              sauberen Code, Performance und moderne Benutzeroberflächen.
+            </p>
+            <p>
+              Ich liebe es, Ideen in funktionierende, ästhetische Websites zu verwandeln
+              – mit HTML, CSS, JavaScript und einem Auge fürs Detail.
+            </p>
+
+            <ul class="about-highlights">
+              <li>✔ Sauberer & wartbarer Code</li>
+              <li>✔ Responsive Design & Barrierefreiheit</li>
+              <li>✔ Offen für Projekte & Zusammenarbeit</li>
+            </ul>
+          </div>
+
+          <div class="about-stats">
+            <div class="stat-card">
+              <div class="stat-number">10+</div>
+              <div class="stat-label">Abgeschlossene Projekte</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number">100%</div>
+              <div class="stat-label">Zuverlässigkeit</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number">∞</div>
+              <div class="stat-label">Leidenschaft für Code</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Fähigkeiten ===== -->
+    <section class="section skills" id="skills">
+      <div class="container section-inner">
+        <div class="section-header">
+          <h2 class="section-title">Fähigkeiten</h2>
+          <p class="section-tagline">Was ich nutze, um zu entwickeln</p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3 class="skill-title">Frontend</h3>
+            <ul class="skill-list">
+              <li>HTML5 / Semantik</li>
+              <li>CSS3 / Flexbox / Grid</li>
+              <li>Responsive Design</li>
+              <li>JavaScript (ES6+)</li>
+              <li>Barrierefreiheit (a11y)</li>
+            </ul>
+          </div>
+
+          <div class="skill-card">
+            <h3 class="skill-title">Frameworks</h3>
+            <ul class="skill-list">
+              <li>React</li>
+              <li>Next.js</li>
+              <li>Tailwind CSS</li>
+              <li>UI-Komponenten</li>
+            </ul>
+          </div>
+
+          <div class="skill-card">
+            <h3 class="skill-title">Workflow</h3>
+            <ul class="skill-list">
+              <li>Git & GitHub</li>
+              <li>Figma → Code</li>
+              <li>Performance-Optimierung</li>
+              <li>Saubere Struktur</li>
+              <li>UI-Animationen</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Projekte ===== -->
+    <section class="section projects" id="projects">
+      <div class="container section-inner">
+        <div class="section-header">
+          <h2 class="section-title">Projekte</h2>
+          <p class="section-tagline">Einige meiner Arbeiten</p>
+        </div>
+
+        <div class="projects-grid">
+
+          <article class="project-card">
+            <div class="project-image project-img-1"></div>
+            <div class="project-content">
+              <h3 class="project-title">Dashboard UI</h3>
+              <p class="project-desc">
+                Ein responsives Admin-Dashboard mit Dark-Mode, Karten und Diagrammen.
+                Erstellt mit React und benutzerdefiniertem CSS.
+              </p>
+              <ul class="project-tags">
+                <li>React</li>
+                <li>CSS Grid</li>
+                <li>Dark Mode</li>
+              </ul>
+              <div class="project-links">
+                <a href="dashboard.html" class="project-link" target="_blank">Live-Demo</a>
+                <a href="#" class="project-link">Quellcode</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image project-img-2"></div>
+            <div class="project-content">
+              <h3 class="project-title">Portfolio Template</h3>
+              <p class="project-desc">
+                Eine moderne Portfolio-Vorlage für Entwickler – schnell,
+                suchmaschinenfreundlich und vollständig responsiv.
+              </p>
+              <ul class="project-tags">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+              </ul>
+              <div class="project-links">
+                <a href="#" class="project-link">Live-Demo</a>
+                <a href="#" class="project-link">Quellcode</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image project-img-3"></div>
+            <div class="project-content">
+              <h3 class="project-title">Landing Page</h3>
+              <p class="project-desc">
+                Eine Marketing-Landing-Page mit weichem Scrollen, klaren CTAs
+                und conversion-orientiertem Layout.
+              </p>
+              <ul class="project-tags">
+                <li>Next.js</li>
+                <li>SEO</li>
+                <li>Responsive</li>
+              </ul>
+              <div class="project-links">
+                <a href="#" class="project-link">Live-Demo</a>
+                <a href="#" class="project-link">Quellcode</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Kontakt ===== -->
+    <section class="section contact" id="contact">
+      <div class="container section-inner contact-inner">
+        <div class="contact-text">
+          <h2 class="section-title">Lass uns zusammenarbeiten</h2>
+          <p class="section-tagline">Du hast eine Idee – ich helfe beim Umsetzen.</p>
+          <p class="contact-desc">
+            Egal ob Webseite, Landing Page oder ein komplettes Dashboard –
+            schreib mir einfach eine Nachricht!
+          </p>
+
+          <div class="contact-details">
+            <p><strong>E-Mail:</strong> <a href="mailto:hello@example.com">hello@example.com</a></p>
+            <p><strong>Ort:</strong> Deutschland (CET)</p>
+          </div>
+        </div>
+
+        <form class="contact-form" action="#" method="post">
+          <div class="form-field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" placeholder="Max Mustermann" required />
+          </div>
+
+          <div class="form-field">
+            <label for="email">E-Mail</label>
+            <input id="email" name="email" type="email" placeholder="max@example.com" required />
+          </div>
+
+          <div class="form-field">
+            <label for="message">Nachricht</label>
+            <textarea id="message" name="message" rows="4" placeholder="Was möchtest du besprechen?"></textarea>
+          </div>
+
+          <button type="submit" class="btn primary-btn form-btn">Nachricht senden</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">© <span id="year"></span> Ibrahim Saleh. Alle Rechte vorbehalten.</p>
+      <ul class="footer-socials">
+        <li><a href="#">GitHub</a></li>
+        <li><a href="#">LinkedIn</a></li>
+        <li><a href="#">Instagram</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
